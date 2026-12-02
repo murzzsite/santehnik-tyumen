@@ -1,15 +1,15 @@
 {
   "site": "https://santex.tech",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "zasor-v-rakovine-chto-delat-tyumen",
       "title": "Засор в раковине: что делать самому и когда вызывать сантехника в Тюмени",
+      "url": "https://santex.tech/blog/zasor-v-rakovine-chto-delat-tyumen/",
       "date": "2026-12-02"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "techet-voda-chto-delat-do-priezda-santehnika",
       "title": "Течёт вода: что делать до приезда сантехника в Тюмени",
