@@ -76,5 +76,6 @@ els.forEach(e => e.classList.add('reveal-up'));
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
 els.forEach(e => io.observe(e)); setTimeout(() => els.forEach(e => e.classList.add('is-in')), 2500); })();
 </script>
+<script>(function(){try{var u="https://lead-relay.leestygpt.workers.dev/hit",d=JSON.stringify({s:"santehnik-tyumen",p:location.pathname||"/",r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon(u,d);else fetch(u,{method:"POST",body:d,keepalive:true,mode:"no-cors"})}catch(e){}})();</script>
 </body>
 </html>
