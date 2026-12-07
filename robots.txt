@@ -10,5 +10,11 @@ Disallow: /outreach.html
 Disallow: /cards.html
 Disallow: /reviews.html
 Disallow: /channels.html
+Disallow: /maps-guide.html
+Disallow: /posts.html
+Disallow: /clients.html
+Disallow: /avito.html
+Disallow: /print.html
+Disallow: /podarki.html
 
 Sitemap: https://santex.tech/sitemap.xml
