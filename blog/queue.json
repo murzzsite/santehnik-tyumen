@@ -1,7 +1,16 @@
 {
   "site": "https://santex.tech",
-  "updated": "2026-12-07",
-  "awaiting": [],
+  "updated": "2026-12-08",
+  "awaiting": [
+    {
+      "slug": "podklyuchenie-stiralnoy-mashiny-chto-podgotovit",
+      "path": "articles/podklyuchenie-stiralnoy-mashiny-chto-podgotovit.md",
+      "title": "Подключение стиральной машины в Тюмени: что подготовить и как проверить результат",
+      "description": "Подключение стиральной машины в Тюмени: что подготовить до приезда мастера, два варианта работ, цены из прайса и проверка после первого запуска.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://santex.tech/blog/preview/760efb8cb3f3/podklyuchenie-stiralnoy-mashiny-chto-podgotovit/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {
