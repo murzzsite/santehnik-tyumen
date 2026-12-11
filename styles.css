@@ -378,3 +378,16 @@ button, input, textarea { font: inherit; color: inherit; }
 .svc__pic { margin: var(--section) var(--margin) 0; height: min(52vh, 520px); overflow: clip; background: var(--surface); }
 .svc__pic img { width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
 @media (max-width: 900px) { .svc__pic { margin-top: 56px; height: 240px; } }
+
+/* ===== панель связи на телефоне ===== */
+.callbar { display: none; }
+.form__status a { color: inherit; }
+@media (max-width: 900px) {
+  .callbar { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 6px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 55; padding: 8px 8px calc(8px + env(safe-area-inset-bottom)); background: var(--bg); box-shadow: 0 -1px 0 rgba(0,0,0,.12); }
+  .callbar a { display: flex; align-items: center; justify-content: center; min-height: 50px; background: var(--surface); font-weight: 600; text-decoration: none; font-size: 1.0625rem; }
+  .callbar a.callbar__call { background: var(--accent); }
+  body.has-callbar { padding-bottom: calc(66px + env(safe-area-inset-bottom)); }
+  .has-callbar .cookie { bottom: calc(74px + env(safe-area-inset-bottom)); }
+  .cookie { padding: 10px 12px; gap: 8px; font-size: .8125rem; }
+  .cookie .btn { min-height: 36px; font-size: .9375rem; }
+}

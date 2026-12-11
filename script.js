@@ -227,9 +227,24 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/DWK7UWQMTC'
     } catch (err) {
       console.error(err);
       btn.textContent = 'Не отправилось';
-      status.textContent = 'Не получилось отправить. Позвоните: +7 999 548-57-02';
+      const msg = ['Здравствуйте! Заявка с сайта.', payload.name, payload.phone, payload.comment].filter(Boolean).join('\n');
+      status.innerHTML = 'Не получилось отправить. Позвоните: <a href="tel:+79995485702">+7 999 548-57-02</a> или <a href="https://wa.me/79995485702?text=' + encodeURIComponent(msg) + '">отправьте заявку в WhatsApp</a>';
     } finally {
       setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 3500);
     }
+  });
+})();
+
+/* ---------- нижняя панель на телефоне: позвонить и написать ---------- */
+(() => {
+  const bar = document.createElement('nav');
+  bar.className = 'callbar';
+  bar.setAttribute('aria-label', 'Связаться с мастером');
+  bar.innerHTML = '<a class="callbar__call" href="tel:+79995485702">Позвонить</a><a href="https://wa.me/79995485702">WhatsApp</a><a href="https://max.ru/u/f9LHodD0cOJCIznxuVm9bfao0KplnugRxkuT4KhsoYIxJk2JsMzFETMhEVc">MAX</a>';
+  document.body.append(bar);
+  document.body.classList.add('has-callbar');
+  bar.addEventListener('click', e => {
+    const a = e.target.closest('a');
+    if (a && window.ym) window.ym(YM_ID, 'reachGoal', a.protocol === 'tel:' ? 'call' : 'messenger');
   });
 })();
