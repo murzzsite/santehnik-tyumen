@@ -3,12 +3,28 @@
   "updated": "2026-12-14",
   "awaiting": [
     {
+      "slug": "nakopitelnyy-ili-protochnyy-vodonagrevatel",
+      "path": "articles/nakopitelnyy-ili-protochnyy-vodonagrevatel.md",
+      "title": "Накопительный или проточный водонагреватель: что выбрать",
+      "description": "Чем отличаются накопительный и проточный водонагреватель, что проверить в квартире и сколько стоит установка в Тюмени.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://santex.tech/blog/preview/fac307381558/nakopitelnyy-ili-protochnyy-vodonagrevatel/"
+    },
+    {
       "slug": "podklyuchenie-stiralnoy-mashiny-chto-podgotovit",
       "path": "articles/podklyuchenie-stiralnoy-mashiny-chto-podgotovit.md",
       "title": "Подключение стиральной машины в Тюмени: что подготовить и как проверить результат",
       "description": "Подключение стиральной машины в Тюмени: что подготовить до приезда мастера, два варианта работ, цены из прайса и проверка после первого запуска.",
       "reading_time": "2 мин чтения",
       "preview_url": "https://santex.tech/blog/preview/760efb8cb3f3/podklyuchenie-stiralnoy-mashiny-chto-podgotovit/"
+    },
+    {
+      "slug": "zamena-smesitelya-v-tyumeni-chto-podgotovit",
+      "path": "articles/zamena-smesitelya-v-tyumeni-chto-podgotovit.md",
+      "title": "Замена смесителя: сколько стоит и что подготовить",
+      "description": "Сколько стоит замена смесителя на кухне и в ванной в Тюмени, что подготовить до приезда мастера и как проверить работу. Прайс открыт.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://santex.tech/blog/preview/19148636b914/zamena-smesitelya-v-tyumeni-chto-podgotovit/"
     }
   ],
   "scheduled": [],
